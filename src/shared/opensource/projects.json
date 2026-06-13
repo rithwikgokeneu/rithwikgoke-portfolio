@@ -1,0 +1,144 @@
+{
+  "data": [
+    {
+      "id": "proj-pdf-automation-saas",
+      "name": "PDF Automation SaaS",
+      "createdAt": "2024-09-01T00:00:00Z",
+      "url": "https://github.com/",
+      "description": "Web-based SaaS platform automating post-processing of PDF documents. Users upload files and receive fully processed outputs with minimal manual intervention.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "Flask",
+          "iconifyClass": "simple-icons:flask"
+        },
+        {
+          "name": "Django",
+          "iconifyClass": "simple-icons:django"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "AWS",
+          "iconifyClass": "simple-icons:amazonaws"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "simple-icons:postgresql"
+        }
+      ]
+    },
+    {
+      "id": "proj-rag-document-qa",
+      "name": "RAG Document Q&A",
+      "createdAt": "2024-06-01T00:00:00Z",
+      "url": "https://github.com/",
+      "description": "RAG application enabling users to query uploaded PDF documents using natural language, leveraging GROQ API and LLaMA 3 for fast inference.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "LangChain",
+          "iconifyClass": "simple-icons:langchain"
+        },
+        {
+          "name": "Streamlit",
+          "iconifyClass": "simple-icons:streamlit"
+        }
+      ]
+    },
+    {
+      "id": "proj-langchain-chatbot",
+      "name": "LangChain Chatbot",
+      "createdAt": "2024-04-01T00:00:00Z",
+      "url": "https://github.com/",
+      "description": "Streamlit web application for chatbot interactions using LangChain and Ollama API, enabling users to select language models and adjust response parameters.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "Streamlit",
+          "iconifyClass": "simple-icons:streamlit"
+        },
+        {
+          "name": "LangChain",
+          "iconifyClass": "simple-icons:langchain"
+        }
+      ]
+    },
+    {
+      "id": "proj-blood-donation-system",
+      "name": "Blood Donation System",
+      "createdAt": "2023-11-01T00:00:00Z",
+      "url": "https://github.com/",
+      "description": "Multi-enterprise desktop application connecting donors, hospitals, blood banks, and volunteers into a centralized platform for efficient blood supply management.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Java",
+          "iconifyClass": "logos-java"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
+    },
+    {
+      "id": "proj-emotion-detection",
+      "name": "Emotion Detection",
+      "createdAt": "2023-08-01T00:00:00Z",
+      "url": "https://github.com/",
+      "description": "Sentiment analysis tool detecting emotions in online reviews from Amazon and Flipkart, analyzing customer feedback to determine underlying sentiment.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "scikit-learn",
+          "iconifyClass": "simple-icons:scikitlearn"
+        },
+        {
+          "name": "pandas",
+          "iconifyClass": "simple-icons:pandas"
+        }
+      ]
+    },
+    {
+      "id": "proj-weather-data-system",
+      "name": "Weather Data System",
+      "createdAt": "2023-05-01T00:00:00Z",
+      "url": "https://github.com/",
+      "description": "Relational database with 10+ entities to store and manage weather data including temperature, humidity, wind speed, and precipitation across locations.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "MySQL",
+          "iconifyClass": "simple-icons:mysql"
+        },
+        {
+          "name": "Power BI",
+          "iconifyClass": "simple-icons:powerbi"
+        }
+      ]
+    }
+  ]
+}
